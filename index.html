@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="ru">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Резюме — Frontend‑разработчик</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <div class="fixed-buttons">
+            <button class="theme-toggle" id="themeToggle" aria-label="Переключить тему">🌙</button>
+            <button class="scroll-top" id="scrollTop" aria-label="Наверх">↑</button>
+        </div>
+
+        <header class="header">
+            <div class="container">
+                <div class="header__content">
+                    <div class="header__photo">
+                        <img src="images/photo.jpg" alt="Фото" class="header__img" />
+                    </div>
+                    <div class="header__info">
+                        <h1 class="header__title">Алексей Стуковников</h1>
+                        <p class="header__subtitle">Студент 4 курса МИИГАиК. Регулярно учусь Frontend-разработке, ищу стажировку или позицию Junior.</p>
+                        <div class="header__contacts">
+                            <a href="https://t.me/alexstukovnikov" class="contact-link" target="_blank">Telegram</a>
+                            <a href="https://github.com/AlexStukovnikov" class="contact-link" target="_blank">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <main>
+            <section class="section" id="education">
+                <div class="container">
+                    <h2 class="section__title">Образование</h2>
+                    <div class="education-item">
+                        <h3 class="education-item__title">МИИГАиК (Московский государственный университет геодезии и картографии)</h3>
+                        <p class="education-item__desc">Факультет геоинформатики и информационной безопасности</p>
+                        <p class="education-item__desc">Специальность «Информационные системы и технологии», бакалавр (2022–2026)</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section section--alt" id="skills">
+                <div class="container">
+                    <h2 class="section__title">Hard skills</h2>
+                    <ul class="skills-list">
+                        <li class="skill-item"><span class="skill-name">HTML5/CSS3</span> — семантическая вёрстка, Flexbox, Grid, адаптивность, доступность</li>
+                        <li class="skill-item"><span class="skill-name">JavaScript (ES6+)</span> — DOM, Fetch, асинхронность, Promises</li>
+                        <li class="skill-item"><span class="skill-name">React</span> — компонентный подход, функциональный подход, основные хуки</li>
+                        <li class="skill-item"><span class="skill-name">Git</span> — Conventional Commits, ветвление, pull/push, работа в команде</li>
+                        <li class="skill-item"><span class="skill-name">Mapbox GL JS</span> — создание интерактивных карт</li>
+                        <li class="skill-item"><span class="skill-name">Prettier</span> — форматирование кода, единый стиль</li>
+                        <li class="skill-item"><span class="skill-name">ESLint</span> — поддержка чистоты кода</li>
+                        <li class="skill-item"><span class="skill-name">Typescript</span> — базовое понимание типов, кастомные типы</li>
+                        <li class="skill-item"><span class="skill-name">Vite</span> — базовое понимание работы сборщиков</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section class="section" id="soft">
+                <div class="container">
+                    <h2 class="section__title">Soft skills</h2>
+                    <ul class="soft-list">
+                        <li class="soft-item">Регулярно набираюсь знаний как в теории, так и на практике</li>
+                        <li class="soft-item">Умею работать в команде, легко нахожу общий язык</li>
+                        <li class="soft-item">Слежу за трендами в IT</li>
+                        <li class="soft-item">Умею искать и правильно задавать вопросы, использую обратную связь для профессионального роста</li>
+                        <li class="soft-item">Читаю техническую документацию на английском</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section class="section section--alt" id="courses">
+                <div class="container">
+                    <h2 class="section__title">Курсы</h2>
+                    <div class="course-item">
+                        <h3 class="course-item__title">Профессия «Фронтенд-разработчик»</h3>
+                        <p class="course-item__meta">Hexlet · февр. 2025 — настоящее время</p>
+                        <p class="course-item__desc">
+                            Завершены модули: основы вёрстки, программирование на JS, React. Выполнен практический проект — Набор из пяти консольных
+                            математических игр.
+                        </p>
+                    </div>
+                    <div class="course-item">
+                        <h3 class="course-item__title">JavaScript Certification</h3>
+                        <p class="course-item__meta">freeCodeCamp · окт. 2025 — настоящее время</p>
+                        <p class="course-item__desc">
+                            Завершена большая часть разделов. Выполнено 2 сертификационных проекта — Онлайн-конвертер Markdown to HTML и Простая драм-машина.
+                        </p>
+                        <div class="course-item__footer">
+                            <a href="https://www.freecodecamp.org/alexstukovnikov" class="course-link" target="_blank" rel="noopener"
+                                >🔗 Профиль на freeCodeCamp</a
+                            >
+                        </div>
+                    </div>
+                    <div class="course-item">
+                        <h3 class="course-item__title">SP | JavaScript: шаг за шагом</h3>
+                        <p class="course-item__meta">Yandex · март 2025 — март 2025</p>
+                        <p class="course-item__desc">Завершен полностью. Прошел курс за 3 дня, закрепил фундаментальные знания.</p>
+                        <div class="course-item__footer">
+                            <a href="https://lms.yandex.ru/profile/153054" class="course-link" target="_blank" rel="noopener">🔗 Профиль на Яндекс.LMS</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section" id="achievements">
+                <div class="container">
+                    <h2 class="section__title">Достижения</h2>
+                    <ul class="achievements-list">
+                        <li class="achievement-item">IT‑марафон Сбера (2024) — топ‑200. Решал алгоритмические задачи и тесты на время.</li>
+                        <li class="achievement-item">
+                            Внутривузовская конференция — выступление с проектом «Интерактивная карта для проведения кампаний D&D».
+                        </li>
+                        <li class="achievement-item">Один из самых активных волонтёров вуза в 2025 году.</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section class="section section--alt" id="projects">
+                <div class="container">
+                    <h2 class="section__title">Проекты</h2>
+                    <div class="projects-grid">
+                        <div class="project-card">
+                            <h3 class="project-card__title">Сайт-резюме</h3>
+                            <ul class="tech-list">
+                                <li class="tech-item">HTML5</li>
+                                <li class="tech-item">CSS3</li>
+                                <li class="tech-item">JavaScript</li>
+                                <li class="tech-item">Flexbox/Grid</li>
+                            </ul>
+                            <p class="project-card__desc">
+                                Адаптивный одностраничный сайт с переключением темы, кнопкой «наверх» и формой обратной связи.
+                                Реализованы плавные анимации, сохранение темы в localStorage.
+                            </p>
+                            <div class="project-card__links">
+                                <a href="https://github.com/AlexStukovnikov/resume" class="project-link" target="_blank">Репозиторий →</a>
+                            </div>
+                        </div>
+
+                        <div class="project-card">
+                            <h3 class="project-card__title">Погодный сайт (Django)</h3>
+                            <ul class="tech-list">
+                                <li class="tech-item">Django</li>
+                                <li class="tech-item">OpenWeatherMap</li>
+                                <li class="tech-item">Docker</li>
+                                <li class="tech-item">GitLab CI</li>
+                            </ul>
+                            <p class="project-card__desc">
+                                Веб-приложение для отображения погоды по городам с использованием OpenWeatherMap API. В рамках вузовской практики настроена
+                                контейнеризация через Docker и непрерывная интеграция (GitLab CI) для автоматического тестирования и сборки.
+                            </p>
+                            <div class="project-card__links">
+                                <a href="https://github.com/AlexStukovnikov/WebWeatherApp" class="project-link" target="_blank">Репозиторий →</a>
+                            </div>
+                        </div>
+
+                        <div class="project-card">
+                            <h3 class="project-card__title">D&D Интерактивная карта</h3>
+                            <ul class="tech-list">
+                                <li class="tech-item">Mapbox GL JS</li>
+                                <li class="tech-item">QGIS</li>
+                                <li class="tech-item">Mapbox Studio</li>
+                                <li class="tech-item">GeoJSON</li>
+                            </ul>
+                            <p class="project-card__desc">
+                                Полностью кастомная карта для проведения кампаний Dungeons & Dragons. Исходная карта сгенерирована с помощью Azgaar's Fantasy
+                                Map Generator, затем обработана в QGIS и Mapbox Studio для создания стилей. В коде реализованы слои с локациями, интерактивные
+                                маркеры и попапы с описанием.
+                            </p>
+                            <div class="project-card__links">
+                                <a href="https://github.com/AlexStukovnikov/PGIS_Fantasy_Map" class="project-link" target="_blank">Репозиторий →</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section" id="contact">
+                <div class="container">
+                    <h2 class="section__title">Связаться со мной</h2>
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name" class="form-label">Имя</label>
+                            <input type="text" id="name" class="form-input" placeholder="Алексей" required />
+                        </div>
+                        <div class="form-group">
+                            <label for="email" class="form-label">Email</label>
+                            <input type="email" id="email" class="form-input" placeholder="alex@example.com" required />
+                        </div>
+                        <div class="form-group">
+                            <label for="message" class="form-label">Сообщение</label>
+                            <textarea id="message" class="form-textarea" rows="4" placeholder="Ваше сообщение..." required></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">Отправить*</button>
+                    </form>
+                    <p class="form-note">*Демо‑форма — данные никуда не уходят</p>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <div class="container">
+                <p>© 2026 Алексей Стуковников</p>
+            </div>
+        </footer>
+
+        <script src="script.js"></script>
+    </body>
+</html>
